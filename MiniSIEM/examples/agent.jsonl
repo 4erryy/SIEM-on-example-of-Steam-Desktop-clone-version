@@ -1,0 +1,10 @@
+{"id": "e01", "source": "agent", "kind": "login.fail", "host": "lab-01", "user": "demo", "timestamp": 1796115600.123}
+{"id": "e02", "source": "agent", "kind": "login.fail", "host": "lab-01", "user": "demo", "timestamp": 1796115620.123}
+{"id": "e03", "source": "agent", "kind": "login.ok", "host": "lab-02", "user": "user2", "timestamp": 1796115623.123}
+{"id": "e04", "source": "agent", "kind": "login.fail", "host": "lab-01", "user": "demo", "timestamp": 1796115640.123}
+{"id": "e05", "source": "agent", "kind": "config.change", "host": "lab-01", "timestamp": 1796115650.123}
+{"id": "e06", "source": "agent", "kind": "login.fail", "host": "lab-01", "user": "demo", "timestamp": 1796115660.123}
+{"id": "e07", "source": "agent", "kind": "login.fail", "host": "lab-01", "user": "demo", "timestamp": 1796115680.123}
+{"id": "e08", "source": "agent", "kind": "service.restart", "host": "lab-01", "timestamp": 1796115690.123}
+{"id": "e09", "source": "agent", "kind": "login.fail", "host": "lab-02", "user": "user2", "timestamp": 1796115695.123}
+{"id": "e10", "source": "agent", "kind": "service.restart", "host": "lab-02", "timestamp": 1796115710.123}

@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "os": "Linux",
+  "machine": "x86_64",
+  "fastapi": "0.141.1",
+  "uvicorn": "0.52.1",
+  "sqlite": "3.53.1"
+}

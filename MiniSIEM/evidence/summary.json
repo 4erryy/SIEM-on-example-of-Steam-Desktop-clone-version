@@ -1,0 +1,134 @@
+{
+  "counts": {
+    "events": 10,
+    "active": 2,
+    "closed": 0,
+    "late": 0
+  },
+  "incidents": [
+    {
+      "id": 2,
+      "rule": "R2",
+      "host": "lab-01",
+      "actor": "",
+      "ts": 1796115690,
+      "state": "new",
+      "verdict": "",
+      "created": "2026-12-13T23:00:34.008+00:00",
+      "n": 2
+    },
+    {
+      "id": 1,
+      "rule": "R1",
+      "host": "lab-01",
+      "actor": "demo",
+      "ts": 1796115680,
+      "state": "new",
+      "verdict": "",
+      "created": "2026-12-13T23:00:34.005+00:00",
+      "n": 5
+    }
+  ],
+  "events": [
+    {
+      "id": "e10",
+      "source": "system",
+      "host": "lab-02",
+      "kind": "service.restart",
+      "actor": "",
+      "ts": 1796115710,
+      "received": "2026-12-13T23:00:34.012+00:00",
+      "late": 0
+    },
+    {
+      "id": "e09",
+      "source": "steamlab",
+      "host": "lab-02",
+      "kind": "login.fail",
+      "actor": "user2",
+      "ts": 1796115695,
+      "received": "2026-12-13T23:00:34.010+00:00",
+      "late": 0
+    },
+    {
+      "id": "e08",
+      "source": "system",
+      "host": "lab-01",
+      "kind": "service.restart",
+      "actor": "",
+      "ts": 1796115690,
+      "received": "2026-12-13T23:00:34.008+00:00",
+      "late": 0
+    },
+    {
+      "id": "e07",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115680,
+      "received": "2026-12-13T23:00:34.005+00:00",
+      "late": 0
+    },
+    {
+      "id": "e06",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115660,
+      "received": "2026-12-13T23:00:34.003+00:00",
+      "late": 0
+    },
+    {
+      "id": "e05",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "config.change",
+      "actor": "",
+      "ts": 1796115650,
+      "received": "2026-12-13T23:00:34.001+00:00",
+      "late": 0
+    },
+    {
+      "id": "e04",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115640,
+      "received": "2026-12-13T23:00:33.999+00:00",
+      "late": 0
+    },
+    {
+      "id": "e03",
+      "source": "steamlab",
+      "host": "lab-02",
+      "kind": "login.ok",
+      "actor": "user2",
+      "ts": 1796115623,
+      "received": "2026-12-13T23:00:33.997+00:00",
+      "late": 0
+    },
+    {
+      "id": "e02",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115620,
+      "received": "2026-12-13T23:00:33.995+00:00",
+      "late": 0
+    },
+    {
+      "id": "e01",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115600,
+      "received": "2026-12-13T23:00:33.991+00:00",
+      "late": 0
+    }
+  ]
+}

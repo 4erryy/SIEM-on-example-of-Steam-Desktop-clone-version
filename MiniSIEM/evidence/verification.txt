@@ -1,0 +1,3 @@
+scenarios : 80 episodes, 280 decisions OK
+control : 400 episodes, 400 decisions OK
+latency: 1000 samples OK

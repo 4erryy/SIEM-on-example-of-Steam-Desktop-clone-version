@@ -1,0 +1,10 @@
+{"id": "e01", "source": "steamlab", "time": "2026-12-01T09:00:00Z", "kind": "login.fail", "host": "lab-01", "user": "demo"}
+{"id": "e02", "source": "steamlab", "time": "2026-12-01T09:00:20Z", "kind": "login.fail", "host": "lab-01", "user": "demo"}
+{"id": "e03", "source": "steamlab", "time": "2026-12-01T09:00:23Z", "kind": "login.ok", "host": "lab-02", "user": "user2"}
+{"id": "e04", "source": "steamlab", "time": "2026-12-01T09:00:40Z", "kind": "login.fail", "host": "lab-01", "user": "demo"}
+{"id": "e05", "source": "steamlab", "time": "2026-12-01T09:00:50Z", "kind": "config.change", "host": "lab-01"}
+{"id": "e06", "source": "steamlab", "time": "2026-12-01T09:01:00Z", "kind": "login.fail", "host": "lab-01", "user": "demo"}
+{"id": "e07", "source": "steamlab", "time": "2026-12-01T09:01:20Z", "kind": "login.fail", "host": "lab-01", "user": "demo"}
+{"id": "e08", "source": "system", "time": "2026-12-01T09:01:30Z", "kind": "service.restart", "host": "lab-01"}
+{"id": "e09", "source": "steamlab", "time": "2026-12-01T09:01:35Z", "kind": "login.fail", "host": "lab-02", "user": "user2"}
+{"id": "e10", "source": "system", "time": "2026-12-01T09:01:50Z", "kind": "service.restart", "host": "lab-02"}

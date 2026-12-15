@@ -1,0 +1,90 @@
+{
+  "id": 1,
+  "rule": "R1",
+  "host": "lab-01",
+  "actor": "demo",
+  "ts": 1796115680,
+  "state": "closed",
+  "verdict": "confirmed",
+  "created": "2026-12-13T23:00:34.005+00:00",
+  "events": [
+    {
+      "id": "e01",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115600,
+      "received": "2026-12-13T23:00:33.991+00:00",
+      "late": 0
+    },
+    {
+      "id": "e02",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115620,
+      "received": "2026-12-13T23:00:33.995+00:00",
+      "late": 0
+    },
+    {
+      "id": "e04",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115640,
+      "received": "2026-12-13T23:00:33.999+00:00",
+      "late": 0
+    },
+    {
+      "id": "e06",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115660,
+      "received": "2026-12-13T23:00:34.003+00:00",
+      "late": 0
+    },
+    {
+      "id": "e07",
+      "source": "steamlab",
+      "host": "lab-01",
+      "kind": "login.fail",
+      "actor": "demo",
+      "ts": 1796115680,
+      "received": "2026-12-13T23:00:34.005+00:00",
+      "late": 0
+    }
+  ],
+  "actions": [
+    {
+      "num": 1,
+      "incident": 1,
+      "state": "new",
+      "verdict": "",
+      "changed": "2026-12-13T23:00:34.005+00:00"
+    },
+    {
+      "num": 3,
+      "incident": 1,
+      "state": "review",
+      "verdict": "",
+      "changed": "2026-12-13T23:00:34.127+00:00"
+    },
+    {
+      "num": 4,
+      "incident": 1,
+      "state": "closed",
+      "verdict": "confirmed",
+      "changed": "2026-12-13T23:00:34.130+00:00"
+    }
+  ],
+  "notification": {
+    "incident": 1,
+    "body": "Mini-SIEM · #1 · R1 · Серия отказов входа · 2026-12-01T09:01:20Z",
+    "status": "pending"
+  }
+}

@@ -1,0 +1,23 @@
+test_metadata_import (test_bridge.BridgeChecks.test_metadata_import) ... ok
+test_unexpected_fields_blocked (test_bridge.BridgeChecks.test_unexpected_fields_blocked) ... ok
+test_boundary_inclusive (test_system.Checks.test_boundary_inclusive) ... ok
+test_boundary_outside (test_system.Checks.test_boundary_outside) ... ok
+test_demo_replay (test_system.Checks.test_demo_replay) ... ok
+test_duplicate_conflict (test_system.Checks.test_duplicate_conflict) ... ok
+test_group_by_host_and_user (test_system.Checks.test_group_by_host_and_user) ... ok
+test_http_and_user_flow (test_system.Checks.test_http_and_user_flow) ... ok
+test_http_rejection (test_system.Checks.test_http_rejection) ... ok
+test_late_events_retained_not_counted (test_system.Checks.test_late_events_retained_not_counted) ... ok
+test_notification_contract_and_retry (test_system.Checks.test_notification_contract_and_retry) ... ok
+test_one_open_and_linked_evidence (test_system.Checks.test_one_open_and_linked_evidence) ... ok
+test_pair_boundary (test_system.Checks.test_pair_boundary) ... ok
+test_pair_other_host (test_system.Checks.test_pair_other_host) ... ok
+test_parallel_replay (test_system.Checks.test_parallel_replay) ... ok
+test_persistence_and_decision (test_system.Checks.test_persistence_and_decision) ... ok
+test_schema_rejection (test_system.Checks.test_schema_rejection) ... ok
+test_time_normalization (test_system.Checks.test_time_normalization) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.122s
+
+OK
